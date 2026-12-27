@@ -1,0 +1,21 @@
+# Australia & NZ NDIS, Housing & Advance-Statement Autonomy Kit (CC0-1.0)
+> Zero-PII CC0 toolkit covering state Listening Devices Acts, DDA 1992, NDIS Restrictive Practices Rules 2018 (2,555-day retention + 5-day/24-hr URP reporting), Vic. MHWA 2022 Advance Statements, NZ HDC Right 7, APP 12/13 AI logs & NACC/NDIS fraud.
+
+## Quick Links
+- [Live Offline Web App](https://xrw3331.github.io/australia-ndis-and-housing-autonomy-kit/)
+- [Public Google Doc Guide](https://docs.google.com/document/d/1Fxswl9eh0gnCUOjKENSTpX6wRbPjAF6igeW1qfMg_wU/edit)
+- [Full Free-AI Paste Pack](packs/australia-ndis-and-housing-autonomy-kit-full.md)
+- [Structured Rulebook YAML](rules/australia-ndis-and-housing-autonomy-kit.yaml)
+- [JSON Database](database/australia-ndis-and-housing-autonomy-kit-db.json)
+
+## Templates
+- [1. Single-Room & Anti-Bullying RA](templates/01-single-room-and-anti-bullying-ra.md)
+- [2. Menu/Service Parity & T-60m](templates/02-menu-service-parity-and-t60m-hold.md)
+- [3. PAD & AI-Scribe Audit](templates/03-pad-and-ai-scribe-audit-demand.md)
+- [4. School Anti-Baiting & SDMA](templates/04-school-anti-baiting-and-sdma.md)
+- [5. Staff Liability & Fraud OPSEC](templates/05-staff-liability-and-whistleblower-opsec.md)
+- [6. Zero-Battery Wallet Card](templates/06-printable-zero-battery-wallet-card.md)
+
+## Companion Hubs
+- [Universal Institutional Autonomy Shield v2.2](https://xrw3331.github.io/institutional-autonomy-shield/)
+- [NYC Shelter Rights Kit v4.2](https://xrw3331.github.io/nyc-shelter-rights-kit/)
